@@ -1,0 +1,67 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -------------------------
+# Virtual Environment
+# -------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.idea/
+.vscode/
+
+# -------------------------
+# Environment Variables (IMPORTANT)
+# -------------------------
+.env
+
+# -------------------------
+# Streamlit Secrets (keep local only)
+# -------------------------
+.streamlit/secrets.toml
+
+# -------------------------
+# Logs & temp files
+# -------------------------
+*.log
+*.tmp
+*.swp
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Build / distribution
+# -------------------------
+build/
+dist/
+*.egg-info/
+
+# -------------------------
+# Data files (optional – uncomment if needed)
+# -------------------------
+# data/
+# *.csv
+# *.xlsx
+
+# -------------------------
+# Jupyter Notebook checkpoints
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# Cache
+# -------------------------
+.cache/
