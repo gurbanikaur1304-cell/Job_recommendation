@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+openai
+requests
+pandas
+PyMuPDF
+beautifulsoup4
